@@ -1,0 +1,6 @@
+[submodule "webforecast-flask-api"]
+	path = webforecast-flask-api
+	url = https://github.com/venkata-vazrala/SDLC_python_webforecast_flask_api.git
+[submodule "python-cli"]
+	path = python-cli
+	url = https://github.com/venkata-vazrala/Python_CLI.git
